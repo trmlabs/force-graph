@@ -60,6 +60,7 @@
     "d3-selection": "2 - 3",
     "d3-zoom": "2 - 3",
     "float-tooltip": "^1.6",
+    "glob": "^11.1.0",
     "index-array-by": "1",
     "kapsule": "^1.16",
     "lodash-es": "4"
@@ -80,5 +81,8 @@
   },
   "engines": {
     "node": ">=12"
+  },
+  "resolutions": {
+    "glob": "11.1.0"
   }
 }
