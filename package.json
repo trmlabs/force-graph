@@ -80,5 +80,8 @@
   },
   "engines": {
     "node": ">=12"
+  },
+  "resolutions": {
+    "glob": "11.1.0"
   }
 }
